@@ -24,3 +24,16 @@ jobs:
       - run: npm run test:runtime
       - run: npm run build
       - run: npm run lint
+
+  dependency-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Audit dependencies for high/critical vulnerabilities
+        run: npm audit --audit-level=high
