@@ -21,14 +21,16 @@
     "@cloudflare/workers-types": "^5.20261223.1",
     "@eslint/js": "^10.0.1",
     "@vitest/coverage-v8": "^5.0.5",
-    "eslint": "^10.9.1",
+    "eslint": "^10.17.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.72.1",
+    "typescript-eslint": "^8.79.0",
     "vitest": "^5.0.5",
     "wrangler": "^4.177.0"
   },
   "overrides": {
-    "minimatch": "^10.2.2"
+    "minimatch": "^11.0.10",
+    "cross-spawn": "^7.1.2",
+    "vite": "^8.4.4"
   },
   "engines": {
     "node": ">=22.0.0"
